@@ -82,7 +82,7 @@
   },
   "tidypulse": {
     "name": "TidyPulse · 极简菜单栏文件管家",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "size_mb": 1.88,
     "notes": "1/3/7 天胶囊自动归档桌面与下载文件，无用安装包暂留勾选清理 + 拖拽白名单",
     "download_url": "",
