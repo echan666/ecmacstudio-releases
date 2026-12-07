@@ -1,45 +1,9 @@
 {
-  "photogate": {
-    "name": "PhotoGate · 相册废图清道夫",
-    "version": "1.1.0",
-    "size_mb": 2.13,
-    "notes": "纯本地 Apple Vision 扫描揪出付款码/工作截图/糊片/>85%相似连拍，一键归集待清理相簿",
-    "download_url": "https://pan.quark.cn/s/b3e11fc8e51c",
-    "quark_code": "/~259c3cjeuu~:/",
-    "updated_at": "2026-12-05"
-  },
-  "menubarmonitor": {
-    "name": "MenuBarMonitor · 极简菜单栏监控",
-    "version": "1.0.0",
-    "size_mb": 1.52,
-    "notes": "1.5MB 稳态 0% CPU 原生顶部菜单栏监控：CPU/内存/GPU/网速/磁盘 + 5档变色 + >95%毛玻璃弹窗",
-    "download_url": "https://pan.quark.cn/s/115183a4f6e5",
-    "quark_code": "/~1dc53cjg31~:/",
-    "updated_at": "2026-12-05"
-  },
-  "collagevlog": {
-    "name": "CollageVlog · 横竖混排 9:16 手账合成器",
-    "version": "规划中",
-    "size_mb": 2.0,
-    "notes": "自动将横版视频与 Live Photo 排成多联分屏/拍立得画框 + 手绘线条动画 + 街头原声混轻音乐",
-    "download_url": "",
-    "quark_code": "",
-    "updated_at": "2026-12-05"
-  },
-  "minianchor": {
-    "name": "MiniAnchor · 外挂 SSD 分流守护管家",
-    "version": "规划中",
-    "size_mb": 2.0,
-    "notes": "一键将 Ollama 模型、系统照片库、剪辑缓存无损搬至 APFS 外置盘并做防掉盘健康监测",
-    "download_url": "",
-    "quark_code": "",
-    "updated_at": "2026-12-05"
-  },
-  "snaptidy": {
-    "name": "SnapTidy · 桌面乱截图看图重命名器",
+  "agentdrop": {
+    "name": "AgentDrop · 跨 Mac 隔空投送 AI 记忆",
     "version": "储备中",
     "size_mb": 2.0,
-    "notes": "监听桌面/下载目录，用本地 Vision OCR + 小模型把 截屏2026...png 秒改可读标题并按主题归档",
+    "notes": "在公司工作站与家里 Mac 之间一键迁移 Antigravity \/ Claude Code \/ Cursor 本地对话、记忆与 Skills",
     "download_url": "",
     "quark_code": "",
     "updated_at": "2026-12-05"
@@ -48,25 +12,16 @@
     "name": "ArkivePage · 防 404 本地网页剪藏箱",
     "version": "储备中",
     "size_mb": 2.0,
-    "notes": "一键抓取公众号/长文正文与配图，生成纯本地离线归档与 Markdown，免云笔记月费订阅",
+    "notes": "一键抓取公众号\/长文正文与配图，生成纯本地离线归档与 Markdown，免云笔记月费订阅",
     "download_url": "",
     "quark_code": "",
     "updated_at": "2026-12-05"
   },
-  "agentdrop": {
-    "name": "AgentDrop · 跨 Mac 隔空投送 AI 记忆",
-    "version": "储备中",
+  "collagevlog": {
+    "name": "CollageVlog · 横竖混排 9:16 手账合成器",
+    "version": "规划中",
     "size_mb": 2.0,
-    "notes": "在公司工作站与家里 Mac 之间一键迁移 Antigravity / Claude Code / Cursor 本地对话、记忆与 Skills",
-    "download_url": "",
-    "quark_code": "",
-    "updated_at": "2026-12-05"
-  },
-  "indieshelf": {
-    "name": "IndieShelf · 独立双店发码运营台",
-    "version": "1.0.0",
-    "size_mb": 2.0,
-    "notes": "本地双店卡密隔离、小红书违禁词体检与多币种净利核算",
+    "notes": "自动将横版视频与 Live Photo 排成多联分屏\/拍立得画框 + 手绘线条动画 + 街头原声混轻音乐",
     "download_url": "",
     "quark_code": "",
     "updated_at": "2026-12-05"
@@ -80,11 +35,56 @@
     "quark_code": "",
     "updated_at": "2026-12-05"
   },
+  "indieshelf": {
+    "name": "IndieShelf · 独立双店发码运营台",
+    "version": "1.0.0",
+    "size_mb": 2.0,
+    "notes": "本地双店卡密隔离、小红书违禁词体检与多币种净利核算",
+    "download_url": "",
+    "quark_code": "",
+    "updated_at": "2026-12-05"
+  },
+  "menubarmonitor": {
+    "name": "MenuBarMonitor · 极简菜单栏监控",
+    "version": "1.0.0",
+    "size_mb": 1.51,
+    "notes": "1.5MB 稳态 0% CPU 原生顶部菜单栏监控：CPU\/内存\/GPU\/网速\/磁盘 + 5档变色 + >95%毛玻璃弹窗",
+    "download_url": "https:\/\/pan.quark.cn\/s\/115183a4f6e5",
+    "quark_code": "\/~1dc53cjg31~:\/",
+    "updated_at": "2026-12-05"
+  },
+  "minianchor": {
+    "name": "MiniAnchor · 外挂 SSD 分流守护管家",
+    "version": "规划中",
+    "size_mb": 2.0,
+    "notes": "一键将 Ollama 模型、系统照片库、剪辑缓存无损搬至 APFS 外置盘并做防掉盘健康监测",
+    "download_url": "",
+    "quark_code": "",
+    "updated_at": "2026-12-05"
+  },
+  "photogate": {
+    "name": "PhotoGate · 相册废图清道夫",
+    "version": "1.1.0",
+    "size_mb": 2.15,
+    "notes": "纯本地 Apple Vision 扫描揪出付款码\/工作截图\/糊片\/>85%相似连拍，一键归集待清理相簿",
+    "download_url": "https:\/\/pan.quark.cn\/s\/b3e11fc8e51c",
+    "quark_code": "\/~259c3cjeuu~:\/",
+    "updated_at": "2026-12-05"
+  },
+  "snaptidy": {
+    "name": "SnapTidy · 桌面乱截图看图重命名器",
+    "version": "储备中",
+    "size_mb": 2.0,
+    "notes": "监听桌面\/下载目录，用本地 Vision OCR + 小模型把 截屏2026...png 秒改可读标题并按主题归档",
+    "download_url": "",
+    "quark_code": "",
+    "updated_at": "2026-12-05"
+  },
   "tidypulse": {
     "name": "TidyPulse · 极简菜单栏文件管家",
     "version": "1.0.1",
-    "size_mb": 1.88,
-    "notes": "1/3/7 天胶囊自动归档桌面与下载文件，无用安装包暂留勾选清理 + 拖拽白名单",
+    "size_mb": 2.60,
+    "notes": "1\/3\/7 天胶囊自动归档桌面与下载文件，无用安装包暂留勾选清理 + 拖拽白名单",
     "download_url": "",
     "quark_code": "",
     "updated_at": "2026-12-05"
