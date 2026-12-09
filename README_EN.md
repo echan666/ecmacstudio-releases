@@ -6,8 +6,8 @@ Lightweight, 100% offline native Swift utilities built for Apple Silicon (M1–M
 
 | App | Latest Version | Repository & Downloads | Feedback & Changelog |
 | --- | --- | --- | --- |
-| [**PhotoGate**](https://github.com/echan666/PhotoGate/blob/main/README_EN.md) | `v1.1.0` | [Download Releases](https://github.com/echan666/PhotoGate/releases/latest) | [Feedback Thread ↗](https://github.com/echan666/PhotoGate/issues/1) |
-| [**MenuBarMonitor**](https://github.com/echan666/MenuBarMonitor/blob/main/README_EN.md) | `v1.1.1` | [Download Releases](https://github.com/echan666/MenuBarMonitor/releases/latest) | [Feedback Thread ↗](https://github.com/echan666/MenuBarMonitor/issues/1) |
+| [**PhotoGate**](https://github.com/echan666/PhotoGate/blob/main/README_EN.md) | `v1.2.1` | [Download Releases](https://github.com/echan666/PhotoGate/releases/latest) | [Feedback Thread ↗](https://github.com/echan666/PhotoGate/issues/1) |
+| [**MenuBarMonitor**](https://github.com/echan666/MenuBarMonitor/blob/main/README_EN.md) | `v1.1.2` | [Download Releases](https://github.com/echan666/MenuBarMonitor/releases/latest) | [Feedback Thread ↗](https://github.com/echan666/MenuBarMonitor/issues/1) |
 
 ---
 
