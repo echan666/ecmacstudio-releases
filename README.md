@@ -6,8 +6,8 @@ Apple Silicon (M1–M6) 纯原生 Swift 轻量工具，100% 本地离线运行�
 
 | 应用 | 最新版本 | 独立仓库 / Releases 下载 | 使用反馈与更新专贴 |
 | --- | --- | --- | --- |
-| [**PhotoGate**](https://github.com/echan666/PhotoGate) | `v1.1.0` | [Releases 下载](https://github.com/echan666/PhotoGate/releases/latest) | [反馈专贴 ↗](https://github.com/echan666/PhotoGate/issues/1) |
-| [**MenuBarMonitor**](https://github.com/echan666/MenuBarMonitor) | `v1.1.1` | [Releases 下载](https://github.com/echan666/MenuBarMonitor/releases/latest) | [反馈专贴 ↗](https://github.com/echan666/MenuBarMonitor/issues/1) |
+| [**PhotoGate**](https://github.com/echan666/PhotoGate) | `v1.2.1` | [Releases 下载](https://github.com/echan666/PhotoGate/releases/latest) | [反馈专贴 ↗](https://github.com/echan666/PhotoGate/issues/1) |
+| [**MenuBarMonitor**](https://github.com/echan666/MenuBarMonitor) | `v1.1.2` | [Releases 下载](https://github.com/echan666/MenuBarMonitor/releases/latest) | [反馈专贴 ↗](https://github.com/echan666/MenuBarMonitor/issues/1) |
 
 ---
 
