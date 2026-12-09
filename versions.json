@@ -1,34 +1,34 @@
 {
   "photogate": {
     "name": "PhotoGate · 相册废图清道夫",
-    "version": "1.1.0",
-    "size_mb": 2.18,
+    "version": "1.1.1",
+    "size_mb": 2.24,
     "notes": "纯本地 Apple Vision 扫描揪出付款码/工作截图/糊片/>85%相似连拍，一键归集待清理相簿",
-    "dmg_url": "https://raw.githubusercontent.com/echan666/ecmacstudio-releases/main/PhotoGate-v1.1.0-macOS.dmg",
-    "cdn_dmg_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/PhotoGate-v1.1.0-macOS.dmg",
+    "dmg_url": "https://raw.githubusercontent.com/echan666/ecmacstudio-releases/main/PhotoGate-v1.1.1-macOS.dmg",
+    "cdn_dmg_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/PhotoGate-v1.1.1-macOS.dmg",
     "github_repo": "echan666/PhotoGate",
-    "github_release_url": "https://github.com/echan666/PhotoGate/releases/download/v1.1.0/PhotoGate-v1.1.0-macOS.dmg",
+    "github_release_url": "https://github.com/echan666/PhotoGate/releases/download/v1.1.1/PhotoGate-v1.1.1-macOS.dmg",
     "github_feedback_url": "https://github.com/echan666/PhotoGate/issues/1",
-    "sha256": "b7a343fee2ed99b2c993d3d28d17f70efe6dec7cd53c6865535bc025a726d8cd",
-    "download_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/PhotoGate-v1.1.0-macOS.dmg",
+    "sha256": "87d2b1dde9b1fca1392d5117689020d6aae3507e99600cb6b91b529423497f46",
+    "download_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/PhotoGate-v1.1.1-macOS.dmg",
     "quark_url": "https://pan.quark.cn/s/7d885157d524",
     "quark_code": "",
-    "updated_at": "2026-12-08"
+    "updated_at": "2026-12-09"
   },
   "menubarmonitor": {
     "name": "MenuBarMonitor · 极简菜单栏监控",
-    "version": "1.1.1",
-    "size_mb": 1.36,
+    "version": "1.1.2",
+    "size_mb": 1.64,
     "notes": "1.5MB 稳态 0% CPU 原生顶部菜单栏监控：Apple 27 Bento 面板 + 5档光学热感变色 + 免密一键释放内存",
-    "dmg_url": "https://raw.githubusercontent.com/echan666/ecmacstudio-releases/main/MenuBarMonitor-v1.1.1-macOS.dmg",
-    "cdn_dmg_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/MenuBarMonitor-v1.1.1-macOS.dmg",
+    "dmg_url": "https://raw.githubusercontent.com/echan666/ecmacstudio-releases/main/MenuBarMonitor-v1.1.2-macOS.dmg",
+    "cdn_dmg_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/MenuBarMonitor-v1.1.2-macOS.dmg",
     "github_repo": "echan666/MenuBarMonitor",
-    "github_release_url": "https://github.com/echan666/MenuBarMonitor/releases/download/v1.1.1/MenuBarMonitor-v1.1.1-macOS.dmg",
+    "github_release_url": "https://github.com/echan666/MenuBarMonitor/releases/download/v1.1.2/MenuBarMonitor-v1.1.2-macOS.dmg",
     "github_feedback_url": "https://github.com/echan666/MenuBarMonitor/issues/1",
-    "sha256": "d52ed12afa30912fd63d7a9e0b36b30190aa26542a91b6835bb3277a54672321",
-    "download_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/MenuBarMonitor-v1.1.1-macOS.dmg",
+    "sha256": "499320ed23854350d58838d08bc028b139c617f767ba8827952d9e8cf837a9f5",
+    "download_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/MenuBarMonitor-v1.1.2-macOS.dmg",
     "quark_url": "https://pan.quark.cn/s/2dea85e22ac9",
     "quark_code": "",
-    "updated_at": "2026-12-08"
+    "updated_at": "2026-12-09"
   }
 }
