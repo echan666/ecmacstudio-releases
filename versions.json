@@ -1,35 +1,35 @@
 {
   "photogate": {
     "name": "PhotoGate · 相册废图清道夫",
-    "version": "1.2.1",
+    "version": "1.2.2",
     "size_mb": 2.44,
     "notes": "全新 Apple 27 应用内一键自动更新与自动安装开关；纯本地 Apple Vision 扫描与全库图搜相似",
-    "dmg_url": "https://raw.githubusercontent.com/echan666/ecmacstudio-releases/main/PhotoGate-v1.2.1-macOS.dmg",
-    "cdn_dmg_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/PhotoGate-v1.2.1-macOS.dmg",
+    "dmg_url": "https://raw.githubusercontent.com/echan666/ecmacstudio-releases/main/PhotoGate-v1.2.2-macOS.dmg",
+    "cdn_dmg_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/PhotoGate-v1.2.2-macOS.dmg",
     "github_repo": "echan666/PhotoGate",
-    "github_release_url": "https://github.com/echan666/PhotoGate/releases/download/v1.2.1/PhotoGate-v1.2.1-macOS.dmg",
+    "github_release_url": "https://github.com/echan666/PhotoGate/releases/download/v1.2.2/PhotoGate-v1.2.2-macOS.dmg",
     "github_feedback_url": "https://github.com/echan666/PhotoGate/issues/1",
-    "sha256": "02553edd30820f6075f17e8f4ba271ddf55a6fe318faa70ba719aa7ff80bf005",
-    "download_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/PhotoGate-v1.2.1-macOS.dmg",
-    "quark_url": "https://pan.quark.cn/s/0d2a560c9e1d",
+    "sha256": "840e1fd40d1a8055fa11179d9d0ca0b0179ef4e81f46214aedd64c9a8fb1d0ac",
+    "download_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/PhotoGate-v1.2.2-macOS.dmg",
+    "quark_url": "https://pan.quark.cn/s/e0e03c28284a",
     "quark_code": "",
-    "updated_at": "2026-12-09"
+    "updated_at": "2026-12-10"
   },
   "menubarmonitor": {
     "name": "MenuBarMonitor · 极简菜单栏监控",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "size_mb": 1.86,
     "notes": "1.8MB 稳态 0% CPU 原生菜单栏监控：双页弹窗 + 运行应用一键关闭 + 独立设置页 + 免密一键释放内存",
-    "dmg_url": "https://raw.githubusercontent.com/echan666/ecmacstudio-releases/main/MenuBarMonitor-v1.2.0-macOS.dmg",
-    "cdn_dmg_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/MenuBarMonitor-v1.2.0-macOS.dmg",
+    "dmg_url": "https://raw.githubusercontent.com/echan666/ecmacstudio-releases/main/MenuBarMonitor-v1.2.1-macOS.dmg",
+    "cdn_dmg_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/MenuBarMonitor-v1.2.1-macOS.dmg",
     "github_repo": "echan666/MenuBarMonitor",
-    "github_release_url": "https://github.com/echan666/MenuBarMonitor/releases/download/v1.2.0/MenuBarMonitor-v1.2.0-macOS.dmg",
+    "github_release_url": "https://github.com/echan666/MenuBarMonitor/releases/download/v1.2.1/MenuBarMonitor-v1.2.1-macOS.dmg",
     "github_feedback_url": "https://github.com/echan666/MenuBarMonitor/issues/1",
-    "sha256": "7d74d0fd9a42b4401e651c15ab40c89839a87b6236c8499ff8d3c263b9f7600f",
-    "download_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/MenuBarMonitor-v1.2.0-macOS.dmg",
-    "quark_url": "https://pan.quark.cn/s/153775430cfd",
+    "sha256": "fb7aee0eed8857956fec45f4284ab272eb60a375c5bad7dc26775ff02570d5f5",
+    "download_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/MenuBarMonitor-v1.2.1-macOS.dmg",
+    "quark_url": "https://pan.quark.cn/s/75690b9fccb6",
     "quark_code": "",
-    "updated_at": "2026-12-09"
+    "updated_at": "2026-12-10"
   },
   "tidypulse": {
     "name": "TidyPulse · 极简菜单栏文件管家",
@@ -45,6 +45,6 @@
     "download_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/TidyPulse-v1.0.1-macOS.dmg",
     "quark_url": "https://pan.quark.cn/s/731c3c8f2689",
     "quark_code": "",
-    "updated_at": "2026-12-09"
+    "updated_at": "2026-12-10"
   }
 }
