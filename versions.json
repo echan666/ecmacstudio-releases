@@ -13,23 +13,23 @@
     "download_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/PhotoGate-v1.2.2-macOS.dmg",
     "quark_url": "https://pan.quark.cn/s/e0e03c28284a",
     "quark_code": "",
-    "updated_at": "2026-12-10"
+    "updated_at": "2026-12-12"
   },
   "menubarmonitor": {
     "name": "MenuBarMonitor · 极简菜单栏监控",
-    "version": "1.2.1",
+    "version": "1.2.2",
     "size_mb": 1.86,
     "notes": "1.8MB 稳态 0% CPU 原生菜单栏监控：双页弹窗 + 运行应用一键关闭 + 独立设置页 + 免密一键释放内存",
-    "dmg_url": "https://raw.githubusercontent.com/echan666/ecmacstudio-releases/main/MenuBarMonitor-v1.2.1-macOS.dmg",
-    "cdn_dmg_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/MenuBarMonitor-v1.2.1-macOS.dmg",
+    "dmg_url": "https://raw.githubusercontent.com/echan666/ecmacstudio-releases/main/MenuBarMonitor-v1.2.2-macOS.dmg",
+    "cdn_dmg_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/MenuBarMonitor-v1.2.2-macOS.dmg",
     "github_repo": "echan666/MenuBarMonitor",
-    "github_release_url": "https://github.com/echan666/MenuBarMonitor/releases/download/v1.2.1/MenuBarMonitor-v1.2.1-macOS.dmg",
+    "github_release_url": "https://github.com/echan666/MenuBarMonitor/releases/download/v1.2.2/MenuBarMonitor-v1.2.2-macOS.dmg",
     "github_feedback_url": "https://github.com/echan666/MenuBarMonitor/issues/1",
-    "sha256": "fb7aee0eed8857956fec45f4284ab272eb60a375c5bad7dc26775ff02570d5f5",
-    "download_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/MenuBarMonitor-v1.2.1-macOS.dmg",
-    "quark_url": "https://pan.quark.cn/s/75690b9fccb6",
+    "sha256": "e80ace7e414bdf173a9a28ec1200a66375371a000cb9d1c672858eca350072fe",
+    "download_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/MenuBarMonitor-v1.2.2-macOS.dmg",
+    "quark_url": "https://pan.quark.cn/s/cd5492b7ed71",
     "quark_code": "",
-    "updated_at": "2026-12-10"
+    "updated_at": "2026-12-12"
   },
   "tidypulse": {
     "name": "TidyPulse · 极简菜单栏文件管家",
@@ -45,6 +45,6 @@
     "download_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/TidyPulse-v1.0.1-macOS.dmg",
     "quark_url": "https://pan.quark.cn/s/731c3c8f2689",
     "quark_code": "",
-    "updated_at": "2026-12-10"
+    "updated_at": "2026-12-12"
   }
 }
