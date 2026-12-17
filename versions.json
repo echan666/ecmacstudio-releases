@@ -3,7 +3,7 @@
     "name": "PhotoGate · 相册废图清道夫",
     "version": "1.3.1",
     "size_mb": 2.66,
-    "notes": "v1.3.1 体验优化：精简解锁弹窗布局与直达跳转体验；延续表情/曝光异常识别、扑克叠放、左键双向框选与可编辑本地视觉模型规则",
+    "notes": "全新 v1.3.0：表情异常/曝光异常端侧识别 + 扑克牌叠放 + 左键双向框选 + 可编辑本地视觉模型规则",
     "dmg_url": "https://raw.githubusercontent.com/echan666/ecmacstudio-releases/main/PhotoGate-v1.3.1-macOS.dmg",
     "cdn_dmg_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/PhotoGate-v1.3.1-macOS.dmg",
     "github_repo": "echan666/PhotoGate",
@@ -13,7 +13,7 @@
     "download_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/PhotoGate-v1.3.1-macOS.dmg",
     "quark_url": "https://pan.quark.cn/s/8cfca73f9ad2",
     "quark_code": "",
-    "updated_at": "2026-12-16"
+    "updated_at": "2026-12-17"
   },
   "menubarmonitor": {
     "name": "MenuBarMonitor · 极简菜单栏监控",
@@ -29,22 +29,22 @@
     "download_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/MenuBarMonitor-v1.2.2-macOS.dmg",
     "quark_url": "https://pan.quark.cn/s/cd5492b7ed71",
     "quark_code": "",
-    "updated_at": "2026-12-16"
+    "updated_at": "2026-12-17"
   },
   "tidypulse": {
     "name": "TidyPulse · 极简菜单栏文件管家",
-    "version": "1.0.1",
-    "size_mb": 2.25,
+    "version": "1.0.2",
+    "size_mb": 2.3,
     "notes": "1/3/7 天胶囊自动归档桌面与下载文件，无用安装包暂留勾选清理 + 拖拽白名单",
-    "dmg_url": "https://raw.githubusercontent.com/echan666/ecmacstudio-releases/main/TidyPulse-v1.0.1-macOS.dmg",
-    "cdn_dmg_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/TidyPulse-v1.0.1-macOS.dmg",
+    "dmg_url": "https://raw.githubusercontent.com/echan666/ecmacstudio-releases/main/TidyPulse-v1.0.2-macOS.dmg",
+    "cdn_dmg_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/TidyPulse-v1.0.2-macOS.dmg",
     "github_repo": "echan666/TidyPulse",
-    "github_release_url": "https://github.com/echan666/TidyPulse/releases/download/v1.0.1/TidyPulse-v1.0.1-macOS.dmg",
+    "github_release_url": "https://github.com/echan666/TidyPulse/releases/download/v1.0.2/TidyPulse-v1.0.2-macOS.dmg",
     "github_feedback_url": "https://github.com/echan666/TidyPulse/issues/1",
-    "sha256": "568747416b8df3945d4f28fc330837124c016dd21f0212e57f65ecc609cb2c18",
-    "download_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/TidyPulse-v1.0.1-macOS.dmg",
-    "quark_url": "https://pan.quark.cn/s/731c3c8f2689",
+    "sha256": "6d24a4caf16673f577573528feead5491b4fe76a050555ed0bcc05295c62c792",
+    "download_url": "https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/TidyPulse-v1.0.2-macOS.dmg",
+    "quark_url": "https://pan.quark.cn/s/d8026c40800f",
     "quark_code": "",
-    "updated_at": "2026-12-16"
+    "updated_at": "2026-12-17"
   }
 }
